@@ -1,0 +1,211 @@
+ body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .navbar-brand .dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background: #0d6efd;
+            border-radius: 50%;
+            margin-right: 6px;
+        }
+
+        .carousel-item img {
+            height: 420px;
+            object-fit: cover;
+        }
+
+        .carousel-caption-custom {
+            position: absolute;
+            top: 50%;
+            left: 8%;
+            transform: translateY(-50%);
+            text-align: left;
+            max-width: 480px;
+        }
+
+        .carousel-caption-custom .badge-promo {
+            background: #0d6efd;
+            color: white;
+            font-size: 0.78rem;
+            padding: 4px 12px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 14px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .carousel-caption-custom h2 {
+            font-size: 2.6rem;
+            font-weight: 800;
+            color: #fff;
+            line-height: 1.1;
+            margin-bottom: 12px;
+        }
+
+        .carousel-caption-custom p {
+            color: rgba(255,255,255,0.85);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .carousel-caption-custom .btn-group-hero {
+            display: flex;
+            gap: 10px;
+        }
+
+        .carousel-img-right {
+            position: absolute;
+            right: 8%;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .carousel-img-right img {
+            height: 200px;
+            object-fit: contain;
+        }
+
+        .section-title {
+            font-weight: 700;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+            transition: transform 0.3s, box-shadow 0.3s;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 .5rem 1rem rgba(0,0,0,.15);
+        }
+
+        .card-img-top {
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .product-img-placeholder {
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.5rem;
+        }
+
+        .badge-product {
+            font-size: 0.72rem;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+
+        .badge-bestseller { background: #dc3545; color: white; }
+        .badge-new { background: #198754; color: white; }
+        .badge-sale { background: #fd7e14; color: white; }
+
+        .price-original {
+            text-decoration: line-through;
+            color: #aaa;
+            font-size: 0.85rem;
+        }
+
+        .promo-banner {
+            background: linear-gradient(135deg, #6610f2, #0d6efd);
+            border-radius: 16px;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            min-height: 280px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .promo-banner .promo-icon {
+            font-size: 3rem;
+            margin-bottom: 12px;
+        }
+
+        .promo-banner h4 {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .promo-banner p {
+            opacity: 0.85;
+            font-size: 0.95rem;
+        }
+
+        .promo-dots {
+            display: flex;
+            gap: 6px;
+            justify-content: center;
+            margin-top: 16px;
+        }
+
+        .promo-dots span {
+            width: 24px;
+            height: 4px;
+            border-radius: 2px;
+            background: rgba(255,255,255,0.4);
+        }
+
+        .promo-dots span.active {
+            background: white;
+            width: 36px;
+        }
+
+        .promo-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            font-size: 1.1rem;
+            cursor: pointer;
+        }
+
+        .promo-nav.left { left: 16px; }
+        .promo-nav.right { right: 16px; }
+
+        .accordion-button:not(.collapsed) {
+            background-color: #e8f0fe;
+            color: #0d6efd;
+            font-weight: 600;
+        }
+
+        .about-section {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 32px;
+        }
+
+        .toast-container {
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            padding: 1rem;
+            z-index: 1100;
+        }
+
+        footer {
+            margin-top: 0;
+
+        }
